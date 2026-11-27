@@ -1,8 +1,0 @@
-.gallery-grid { padding: 12px; }
-.gallery-grid child { padding: 6px; border-radius: 14px; }
-.gallery-tile { background: alpha(@window_fg_color, .055); border-radius: 12px; }
-.gallery-tile picture { border-radius: 12px; }
-.gallery-badge { background: alpha(black, .7); color: white; border-radius: 9px; padding: 5px 8px; margin: 8px; }
-.gallery-caption { margin: 6px; font-size: .9em; }
-.gallery-viewer { background: #141414; }
-.gallery-viewer label { color: white; }

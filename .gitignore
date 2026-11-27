@@ -1,10 +1,12 @@
-# Independent local platform checkouts; the hub tracks docs, WellBeing and Gallery.
+# Independent local project checkouts; the hub tracks documentation only.
 /Unity_Linux/
 /Unity_Windows/
 /Unity_Android/
 /Unity_Phone/
 /Unity_Messages/
 /Unity_Continuity_Companion/
+/Unity_Gallery/
+/Unity_WellBeing/
 # Original source/history preserved locally during the split.
 /.unity-split-backup/
 __pycache__/
