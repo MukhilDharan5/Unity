@@ -1,10 +1,10 @@
 # Repository ownership
 
-Unity is split by source ownership into seven repositories. Core, Basic and Advanced describe feature layers inside those implementations; they do not add more repositories. This documentation repository contains no application source, build system, SDK or shared executable library.
+Unity is split by source ownership into seven repositories. Core, Basic and Advanced describe feature layers inside those implementations; they do not add more repositories. The hub includes the dedicated `Unity_Gallery/` libadwaita photo/video viewer and the new `Unity_WellBeing/` application, which merges the existing Unity Health source with screen-time monitoring. The other application implementations remain in their platform repositories.
 
 | Repository | Source root in the existing workspace | Ownership |
 | --- | --- | --- |
-| [unity](https://github.com/MukhilDharan5/Unity) | Workspace root | Explanation, tiers and repository directory. |
+| [unity](https://github.com/MukhilDharan5/Unity) | Workspace root | Explanation, tiers, repository directory, Unity WellBeing and Unity Gallery. |
 | [unity_linux](https://github.com/MukhilDharan5/Unity_Linux) | `Unity_Linux/` | Rust daemon/crates, D-Bus contract, CLI, GTK app, Linux helpers, packaging and tests. |
 | [unity_windows](https://github.com/MukhilDharan5/Unity_Windows) | `Unity_Windows/` | .NET solution, Windows host, transport/platform adapters, WinUI app, native browser host, packaging and tests. |
 | [unity_android](https://github.com/MukhilDharan5/Unity_Android) | `Unity_Android/` | Kotlin connectivity app, transport/protocol, permission flows, platform feature adapters, Phone/Messages bridges and tests. |
@@ -12,7 +12,7 @@ Unity is split by source ownership into seven repositories. Core, Basic and Adva
 | [unity_messages](https://github.com/MukhilDharan5/Unity_Messages) | `Unity_Messages/` | Android `app/` and `ipc/`, Linux `linux/`, Messages adapters, tests and build tools. |
 | [unity_Continuity_companion](https://github.com/MukhilDharan5/Unity_Continuity_Companion) | `Unity_Continuity_Companion/` | Firefox extension in `firefox-session-continuity/`, browser storage/restoration, extension build/packaging and tests. |
 
-Each source root is an independent Git repository with its own `origin`. In the current workspace they are ignored local checkouts inside the documentation root, not submodules. They do not appear when cloning the documentation repository. To preserve the existing build-tool fallback and integration paths, keep the source checkouts side by side using the directory names shown above. Cloning a repository into that source root places its files directly there; do not create another same-named directory inside it.
+The six platform source roots listed below the hub are independent Git repositories with their own `origin`. In the current workspace they are ignored local checkouts inside the hub, not submodules. They do not appear when cloning the hub. `Unity_Gallery/` and `Unity_WellBeing/` are instead part of the hub. To preserve the existing build-tool fallback and integration paths, keep the platform checkouts side by side using the directory names shown above. Cloning a repository into that source root places its files directly there; do not create another same-named directory inside it.
 
 The repository URLs use GitHub's existing capitalization; the logical names requested for the split are shown in the first column. Each repository contains its own source and documentation.
 
@@ -37,3 +37,7 @@ Windows publishing uses its own license and bundled scrcpy license. Its optional
 The original root GPL license is retained in the hub and copied to Linux, Windows, Android and Continuity Companion, whose source previously lived under that license. Messages keeps its existing license. Phone's existing documentation says no license has been assigned to its original source; this split does not assign one. Keep third-party license notices with their assets.
 
 Publishing the source does not rebuild, sign, install or validate the products on physical hardware. See platform-specific build guides and evidence for existing functionality. Published release artifacts are separate from source control; caches, credentials, debug keys, build directories and local APK distributions are excluded from the new repositories.
+
+## Unity Gallery
+
+The hub tracks `Unity_Gallery/`. Linux owns its existing authenticated gallery/file transport and temporary viewing lifecycle; Android owns scoped MediaStore listing, thumbnails and selected-item metadata. The new gallery frontend owns browsing and viewing through the public D-Bus API. Unity’s old Photos page now launches it. Install with `python3 Unity_Gallery/install.py` or the Linux installer’s explicit `--component gallery`; `--gallery-source` supports a non-sibling source layout. See [Unity Gallery](../Unity_Gallery/README.md) for storage lifetimes, dependencies and validation.

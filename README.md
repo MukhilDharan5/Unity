@@ -2,7 +2,7 @@
 
 Unity is a local-first platform for connecting your phone and computers. It lets paired devices communicate and adds optional tools for sharing, notifications, media, calls, messages and remote control. This is the Unity device-connectivity project, unrelated to the Unity game engine.
 
-**This repository is the documentation hub.** It explains Unity, its three feature tiers and the repositories that implement it. Application source, builds and tests belong in the linked repositories.
+**This repository hosts the documentation hub, [Unity WellBeing](Unity_WellBeing/README.md), and [Unity Gallery](Unity_Gallery/README.md).** WellBeing is a native libadwaita screen-time monitor that combines desktop app usage, paired Android usage records, and the existing Unity Health views. Unity Gallery is a dedicated libadwaita photo/video viewer with lazy thumbnails, on-click metadata and temporary full-resolution originals. The other platform applications remain in the linked repositories.
 
 ## Unity Core, Basic and Advanced
 
@@ -22,7 +22,7 @@ Basic describes a similar use case to KDE Connect and Phone Link; Unity uses its
 
 | Repository | Owns |
 | --- | --- |
-| [unity](https://github.com/MukhilDharan5/Unity) | This documentation hub: project explanation, tiers, architecture boundaries and repository directory. |
+| [unity](https://github.com/MukhilDharan5/Unity) | This documentation hub and the Unity Gallery and Unity WellBeing applications. |
 | [unity_linux](https://github.com/MukhilDharan5/Unity_Linux) | Linux communication service, D-Bus API, CLI, GTK app and Linux integrations. |
 | [unity_windows](https://github.com/MukhilDharan5/Unity_Windows) | Windows communication host, native Windows app and Windows integrations. |
 | [unity_android](https://github.com/MukhilDharan5/Unity_Android) | Android connectivity companion, Android integrations and the local bridges to Phone and Messages. |
@@ -30,7 +30,24 @@ Basic describes a similar use case to KDE Connect and Phone Link; Unity uses its
 | [unity_messages](https://github.com/MukhilDharan5/Unity_Messages) | Unity Messages for Android and Linux: SMS ownership and desktop messaging client. |
 | [unity_Continuity_companion](https://github.com/MukhilDharan5/Unity_Continuity_Companion) | Firefox extension, browser session continuity, extension packaging and browser tests. |
 
-The repository links above identify each project’s source and documentation. Clone the repositories you need; the documentation hub does not include application source.
+The repository links above identify each platform’s source and documentation. Clone the platform repositories you need. Unity Gallery source is included in `Unity_Gallery/` and requires the matching Linux daemon and Android companion changes. Unity WellBeing source is included in `Unity_WellBeing/`; its screen-time bridge also requires the updated Linux and Android platform checkouts.
+
+For a development layout with both applications and their platform integrations,
+clone the repositories side by side:
+
+```sh
+git clone https://github.com/MukhilDharan5/Unity.git
+cd Unity
+git clone https://github.com/MukhilDharan5/Unity_Linux.git
+git clone https://github.com/MukhilDharan5/Unity_Android.git
+```
+
+Follow the [Linux build guide](https://github.com/MukhilDharan5/Unity_Linux/blob/main/docs/build.md), the
+[Android build guide](https://github.com/MukhilDharan5/Unity_Android/blob/main/docs/build.md), and the application READMEs
+for [Gallery](Unity_Gallery/README.md) and [WellBeing](Unity_WellBeing/README.md).
+The Linux and Android directories are independent checkouts and are not included
+when the hub is cloned. Other optional platform repositories can be cloned into
+the same directory; see the [repository guide](docs/repositories.md).
 
 Phone and Messages are separate applications. Android owns calls, contacts, SMS, system roles and permissions. Their Linux clients use Unity's authenticated communication service; neither app introduces a second network transport or pairing system. Their Android apps can be used locally without a desktop connection. Windows implementation details and limits remain in the Windows repository; this split does not add Windows Phone or Messages applications.
 

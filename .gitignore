@@ -1,4 +1,4 @@
-# Independent local checkouts; the Unity hub tracks documentation only.
+# Independent local platform checkouts; the hub tracks docs, WellBeing and Gallery.
 /Unity_Linux/
 /Unity_Windows/
 /Unity_Android/

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Unity Gallery
+Comment=Browse photos and videos on your phone
+Exec=unity-gallery
+Icon=org.unityconnect.Gallery
+Terminal=false
+Categories=GNOME;GTK;Graphics;Photography;Viewer;
+StartupNotify=true

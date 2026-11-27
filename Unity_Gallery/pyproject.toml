@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unity-gallery"
+version = "0.1.0"
+description = "Native libadwaita gallery with on-demand phone media and temporary originals"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+
+[project.scripts]
+unity-gallery = "unity_gallery.application:main"
+
+[tool.setuptools]
+packages = ["unity_gallery"]
+
+[tool.setuptools.package-data]
+unity_gallery = ["data/*"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["unity_gallery/data/org.unityconnect.Gallery.desktop"]
+"share/icons/hicolor/scalable/apps" = ["unity_gallery/data/org.unityconnect.Gallery.svg"]

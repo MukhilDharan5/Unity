@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-24",
+  "checks": {
+    "linux_daemon_cli_build": "passed (optimized offline release build)",
+    "rust_gallery_unit": "passed (2 tests, including activity-based retention)",
+    "rust_preview_validation": "passed (3 tests)",
+    "tls_dbus_gallery_lifecycle": "passed (verified viewing bytes, matching transfers, cancellation, owner exit, feature revocation, clipboard lifetime, preserved downloads)",
+    "native_gallery_ui": "passed (viewport loading, pagination, metadata on click, original photo and WebM video viewing, cleanup, explicit copy/download, filters, 390px layout)",
+    "connectivity_gallery_delegation": "passed",
+    "connectivity_gtk_smoke": "passed",
+    "android_gallery_provider_tests": "passed (2 tests)",
+    "standalone_and_linux_installer_staging": "passed (including a prefix containing spaces)",
+    "python_compilation_and_git_diff_whitespace": "passed",
+    "rust_transfer_validation": "passed (4 tests, including >4 GiB and u64-size declarations without preallocation or counter overflow)",
+    "large_original_tls_dbus": "passed (65 MiB + 17 bytes, SHA-256 verified, temporary storage and cleanup)",
+    "large_file_picker": "passed (6 GiB + 1 byte sparse file accepted)",
+    "gallery_transfer_deadlines": "passed (2 client tests; original transfers have no total-duration timeout)",
+    "android_gallery_and_file_provider_tests": "passed (5 tests, including a streamed 65 MiB + 17 byte file)",
+    "android_companion_apks": "built and signed (standard Unity and Preview)",
+    "gallery_verified_child_launcher": "passed (isolated daemon; exact child PID authorization)",
+    "laptop_installation": "installed under /home/mukhildharan/.local; release binary hashes verified; daemon active; Gallery open and authorized; paired phone reconnected"
+  },
+  "screenshots": [
+    "screenshots/gallery.png",
+    "screenshots/gallery-compact.png",
+    "screenshots/viewer.png"
+  ],
+  "limits": [
+    "Metadata availability depends on Android/provider permissions and response bounds",
+    "Video decoding depends on installed GTK/GStreamer codecs",
+    "Storage, filesystem and connection constraints still apply; there is no fixed application file-size or total-transfer-duration cap"
+  ],
+  "physical_phone_validation": false,
+  "installed_or_deployed": true,
+  "installation_report": "/home/mukhildharan/.local/share/unity-gallery/installation.json",
+  "phone_companion_updated": false,
+  "companion_artifacts": [
+    "dist/Unity-Companion-unlimited.apk",
+    "dist/Unity-Preview-unlimited.apk"
+  ]
+}
