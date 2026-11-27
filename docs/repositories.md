@@ -1,6 +1,6 @@
 # Repository ownership
 
-Unity is split by source ownership into seven repositories. Core, Basic and Advanced describe feature layers inside those implementations; they do not add more repositories. The hub includes the dedicated `Unity_Gallery/` libadwaita photo/video viewer and the new `Unity_WellBeing/` application, which merges the existing Unity Health source with screen-time monitoring. The other application implementations remain in their platform repositories.
+The original Unity platform split uses the hub and six implementation repositories listed below. Additional applications include the independent [Unity Automation Engine](https://github.com/MukhilDharan5/Unity_Automation_Engine) and [Unity Context Engine](https://github.com/MukhilDharan5/Unity_Context_Engine). Core, Basic and Advanced describe feature layers inside these implementations; they do not add more repositories. The hub includes the dedicated `Unity_Gallery/` libadwaita photo/video viewer and the `Unity_WellBeing/` application, which merges the existing Unity Health source with screen-time monitoring.
 
 | Repository | Source root in the existing workspace | Ownership |
 | --- | --- | --- |

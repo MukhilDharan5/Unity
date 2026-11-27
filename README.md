@@ -29,6 +29,8 @@ Basic describes a similar use case to KDE Connect and Phone Link; Unity uses its
 | [unity_Phone](https://github.com/MukhilDharan5/Unity_Phone) | Unity Phone for Android and Linux: dialer, contacts, call history and desktop phone client. |
 | [unity_messages](https://github.com/MukhilDharan5/Unity_Messages) | Unity Messages for Android and Linux: SMS ownership and desktop messaging client. |
 | [unity_Continuity_companion](https://github.com/MukhilDharan5/Unity_Continuity_Companion) | Firefox extension, browser session continuity, extension packaging and browser tests. |
+| [Unity Automation Engine](https://github.com/MukhilDharan5/Unity_Automation_Engine) | Linux routine and mode builder, script library and background automation service. |
+| [Unity Context Engine](https://github.com/MukhilDharan5/Unity_Context_Engine) | Read-only desktop and device context for Unity and automation. |
 
 The repository links above identify each platform’s source and documentation. Clone the platform repositories you need. Unity Gallery source is included in `Unity_Gallery/` and requires the matching Linux daemon and Android companion changes. Unity WellBeing source is included in `Unity_WellBeing/`; its screen-time bridge also requires the updated Linux and Android platform checkouts.
 
