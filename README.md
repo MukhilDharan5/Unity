@@ -31,6 +31,11 @@ Basic describes a similar use case to KDE Connect and Phone Link; Unity uses its
 | [unity_Continuity_companion](https://github.com/MukhilDharan5/Unity_Continuity_Companion) | Firefox extension, browser session continuity, extension packaging and browser tests. |
 | [Unity Automation Engine](https://github.com/MukhilDharan5/Unity_Automation_Engine) | Linux routine and mode builder, script library and background automation service. |
 | [Unity Context Engine](https://github.com/MukhilDharan5/Unity_Context_Engine) | Read-only desktop and device context for Unity and automation. |
+| [Unity Scheduler](https://github.com/MukhilDharan5/Unity_Scheduler) | Standalone SimpleScheduler script library and scheduler, whose functionality is incorporated into Automation Engine. |
+| [Unity Power Controls](https://github.com/MukhilDharan5/Unity_Power_Controls) | Standalone Singularity Control Center for supported Lenovo hardware. |
+| [Unity Power Guardian](https://github.com/MukhilDharan5/Unity_Power_Guardian) | Standalone Linux power-management application. |
+| [Unity Xperimental](https://github.com/MukhilDharan5/Unity_Xperimental) | Research and experimental ideas, separate from supported platform features. |
+| [Experimental call audio bridge](https://github.com/MukhilDharan5/Android_Privilaged_Call_Audio_Bridge) | Feasibility research for a proposed cellular call-audio integration; the live path is unverified. |
 
 The repository links above identify each platform’s source and documentation. Clone the platform repositories you need. Unity Gallery source is included in `Unity_Gallery/` and requires the matching Linux daemon and Android companion changes. Unity WellBeing source is included in `Unity_WellBeing/`; its screen-time bridge also requires the updated Linux and Android platform checkouts.
 

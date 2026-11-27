@@ -2,6 +2,10 @@
 
 Unity Gallery is a dedicated GTK 4/libadwaita application for photos and videos on a paired Android phone. Unity handles pairing, permissions and encrypted transport; the gallery uses its public, owner-authorized D-Bus API.
 
+## Relationship to other Unity projects
+
+Gallery is maintained in the [Unity hub](https://github.com/MukhilDharan5/Unity). [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux) owns the daemon, authenticated transfers and temporary viewing lifecycle; [Unity Android](https://github.com/MukhilDharan5/Unity_Android) provides the phone's MediaStore listings and selected media. [Unity WellBeing](../Unity_WellBeing/README.md) is a separate desktop and Android application in the same hub. Use matching platform updates for Gallery's D-Bus and media operations.
+
 - Browsing requests lightweight pages of up to 60 item IDs, types and dates. Load more continues through accessible media. Photos and videos can be filtered separately.
 - Only thumbnails intersecting the viewport are requested, at most two at a time. Thumbnails have a 320-pixel/32 KiB protocol limit, a bounded memory cache, and no disk cache.
 - Opening an item fetches its available MediaStore information, image EXIF or video metadata, plus the **verified full-resolution original**. Photos display in the app; videos play with GTK/GStreamer. Information is available from the viewer’s information button. Metadata is held in memory and cleared when the viewer closes.
